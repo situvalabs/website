@@ -1,0 +1,81 @@
+---
+import Document from '../layouts/Document.astro';
+import { contactPath, legalPath } from '../site';
+---
+
+<Document title="Privacy policy" description="What we collect when you visit the website or sign in to a private service, and how to delete your account.">
+  <p class="text-sm text-muted">Effective <time datetime="2026-12-06">6 December 2026</time></p>
+  <p>
+    Michael Kaplan, an individual entrepreneur in Prague, Czech Republic, is the data controller
+    for this website and the platform’s sign-in service. For privacy questions, <a href={contactPath}>contact us</a>.
+    See our <a href={legalPath}>legal information</a> for registration details.
+  </p>
+
+  <h2>Signing in to the platform</h2>
+  <p>
+    When you sign in to a private service, we collect only the account information
+    needed to identify you. We use it to recognize your account and check which
+    services you have permission to use. We rely on our legitimate interest in limiting
+    access to authorized users under Article 6(1)(f) GDPR.
+  </p>
+
+  <h2 id="google-user-data">Google user data</h2>
+  <p>
+    If you choose Google, Google shares identifying information, including your Google account
+    identifier, with Amazon Cognito. Cognito is the sign-in service provided by Amazon Web
+    Services (AWS). It stores the identity information linked to your platform account. The
+    private application receives your platform identity from Cognito so it can check your access.
+  </p>
+  <p>
+    We do not access your Gmail messages, Google Drive files, Google Calendar events
+    or content from other Google services. Cognito encrypts stored account information and
+    protects it in transit.
+  </p>
+
+  <h2>Retention and account deletion</h2>
+  <p>
+    Cognito keeps your sign-in record while your platform account exists so it can recognize you
+    when you return. To revoke Google authorization, select Situva Labs in your{" "}
+    <a href="https://myaccount.google.com/connections">Google Account connections</a> and remove
+    the connection. Your platform account and its stored information remain until separately deleted.
+  </p>
+  <p>
+    To request deletion of your platform account and associated personal data, including data
+    held by private applications, <a href={contactPath}>contact us</a> and identify the
+    account you want removed. You can request deletion whether or not you have disconnected Google.
+  </p>
+
+  <h2>Website visits and email</h2>
+  <p>
+    You can read this website without signing in. GitHub Pages hosts it and records visitors’
+    IP addresses for security. We use no analytics or tracking cookies. Your browser
+    stores your theme choice on your device.
+  </p>
+  <p>
+    If you email us, we use your address and message to reply. We rely on our legitimate
+    interest in answering enquiries under Article 6(1)(f) GDPR.
+  </p>
+
+  <h2>International transfers</h2>
+  <p>
+    AWS, Google and GitHub may process data outside the European Economic Area, including in the
+    United States. Depending on the transfer, safeguards can include an EU adequacy decision or
+    standard contractual clauses. For details, see{" "}
+    <a href="https://aws.amazon.com/compliance/eu-data-protection/">AWS’s EU data protection information</a>,{" "}
+    <a href="https://policies.google.com/privacy/frameworks">Google’s data transfer frameworks</a> and{" "}
+    <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.
+  </p>
+
+  <h2>Your rights</h2>
+  <p>
+    <a href={contactPath}>Contact us</a> to request access, correction, erasure or
+    restriction of your data. You can object to processing based on legitimate interests and
+    request data portability where it applies. Where processing relies on consent, you can
+    withdraw it at any time. We use the details in your request to meet our legal obligation
+    to respond under Article 6(1)(c) GDPR.
+  </p>
+  <p>
+    You can also lodge a complaint with your local supervisory authority or the{" "}
+    <a href="https://uoou.gov.cz/verejnost/stiznost-na-spravce-nebo-zpracovatele">Czech Office for Personal Data Protection (ÚOOÚ)</a>.
+  </p>
+</Document>

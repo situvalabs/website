@@ -1,0 +1,29 @@
+---
+import Document from '../layouts/Document.astro';
+import { contactPath } from '../site';
+---
+
+<Document title="Legal information" description="Operator, trade registration, contact details and terms of use for Situva Labs.">
+  <p>The operator of Situva Labs is Michael Kaplan, an individual entrepreneur in Prague, Czech Republic.</p>
+  <dl class="mt-6 space-y-6 [&_dt]:text-[.9375rem] [&_dt]:text-muted [&_dd]:mt-1">
+    <div>
+      <dt>Business identification number (IČO)</dt>
+      <dd>08850135</dd>
+    </div>
+    <div>
+      <dt>Registration</dt>
+      <dd>Czech Trade Licensing Register</dd>
+    </div>
+    <div>
+      <dt>Contact</dt>
+      <dd><a href={contactPath}>Contact details</a></dd>
+    </div>
+  </dl>
+
+  <h2 id="terms-of-use">Terms of use</h2>
+  <p>
+    Anyone may read this website. Our applications and shared services are private.
+    Use them only through your own authorized account and within the access granted to you.
+    If you have questions about your access, <a href={contactPath}>contact us</a>.
+  </p>
+</Document>

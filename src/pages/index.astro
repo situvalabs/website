@@ -1,0 +1,45 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Icon from '../components/Icon.astro';
+import { description, privacyPath, situva } from '../site';
+---
+
+<Layout description={description}>
+  <section aria-labelledby="labs-heading"
+           class="grid grid-cols-[minmax(0,1fr)_clamp(4rem,20vw,7.5rem)] items-center gap-x-3 py-12
+                  sm:grid-cols-[minmax(0,1fr)_clamp(10rem,25vw,19rem)] sm:gap-x-8 sm:py-[clamp(3rem,6vh,4rem)]">
+    <h1 id="labs-heading" class="col-start-1 row-start-1 text-[clamp(2.75rem,7.5vw,5rem)] leading-none font-semibold
+                                 tracking-[-.055em] sm:self-end">
+      Situva Labs
+    </h1>
+    <div class="col-span-full row-start-2 mt-4 max-w-[36rem] sm:col-span-1 sm:self-start">
+      <p class="text-xl/[1.4] tracking-[-.025em] sm:text-2xl/[1.4]">{description}</p>
+      <p class="mt-3 max-w-[45ch] text-lg/[1.55] text-muted">
+        A place to explore ideas, experiment with technology and build interesting things.
+      </p>
+      <a href={situva} class="mt-4 inline-flex min-h-11 items-center gap-2 text-[.9375rem] font-medium underline
+                              decoration-line underline-offset-4 hover:decoration-current">
+        Visit Situva <Icon name="external-link" />
+      </a>
+    </div>
+    <span aria-hidden="true" class="col-start-2 row-start-1 aspect-square bg-movement bg-contain bg-center bg-no-repeat sm:row-span-2"></span>
+  </section>
+
+  <section aria-labelledby="platform-heading"
+           class="mb-12 flex flex-col items-start justify-between gap-6 border-t border-line py-[clamp(2rem,3.5vw,3rem)] sm:flex-row sm:items-center sm:gap-12">
+    <div class="max-w-[61ch]">
+      <h2 id="platform-heading" class="text-[clamp(1.75rem,3vw,2.25rem)] leading-[1.15] font-semibold tracking-[-.035em]">Platform</h2>
+      <p class="mt-3 text-[1.0625rem]">
+        We operate private applications and shared services for authorized users and collaborators.
+      </p>
+      <p class="mt-3 text-[1.0625rem] text-muted">
+        You can sign in with Google or another supported provider. We use your account
+        information only to identify you and check which services you can access.
+      </p>
+    </div>
+    <a href={privacyPath} class="inline-flex min-h-11 flex-none items-center rounded-brand bg-signal px-5 py-[.65rem]
+                                 text-[.9375rem] font-semibold text-on-accent underline-offset-4 hover:underline">
+      Privacy policy
+    </a>
+  </section>
+</Layout>

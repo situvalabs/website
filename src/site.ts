@@ -1,0 +1,10 @@
+export const homePath = import.meta.env.BASE_URL;
+export const brandPath = `${homePath}brand/`;
+export const contactPath = `${homePath}contact/`;
+export const legalPath = `${homePath}legal/`;
+export const privacyPath = `${homePath}privacy/`;
+export const name = 'Situva Labs';
+export const description = 'The engineering and experimental side of Situva.';
+export const email = 'hello@situvalabs.com';
+export const github = 'https://github.com/situvalabs';
+export const situva = 'https://situva.com/';
